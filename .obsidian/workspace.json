@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "5eaab9aa7c7ad419",
+        "id": "ef62f5fd28cb5685",
         "type": "tabs",
         "children": [
           {
-            "id": "7f06f52490aed814",
+            "id": "5a4362f557873cbd",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-29.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "2026-12-29"
             }
           }
         ]
@@ -75,8 +82,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -203,17 +209,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f06f52490aed814",
+  "active": "5a4362f557873cbd",
   "lastOpenFiles": [
+    "Daily Logs/2026-12-29.md",
+    "2026-12-28.md",
+    "2026-12-29.md",
+    "2026-12-16.md",
+    "Daily Logs/2026-12-21.md",
+    "2026-12-22.md",
+    "Daily Logs/2026-12-28.md",
     "Daily Logs/2026-10-30.md",
     "Daily Logs/2026-12-10.md",
     "Daily Logs/2026-12-09.md",
     "Daily Logs/2026-11-27.md",
-    "2026-12-22.md",
     "Daily Logs/2026-12-16.md",
     "Daily Logs/2026-12-15.md",
     "Daily Logs/2026-12-11.md",
-    "2026-12-16.md",
     "PLO/2026-12-14.md",
     "PLO/2026-12-11.md",
     "Sessions.md",
@@ -229,11 +240,6 @@
     "2026-12-01.md",
     "Daily Logs/2026-12-02.md",
     "PLO/2026-11-20 - PLO.md",
-    "Daily Logs/2026-12-01.md",
-    "Daily Logs/2026-11-30.md",
-    "2026-11-26.md",
-    "Daily Logs/2026-11-26.md",
-    "Custom Objects/2026-11-25.md",
     "Custom Objects",
     "Production POD",
     "Daily Logs/OneDrive_1_9-24-2026 2",
